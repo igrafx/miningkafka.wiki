@@ -1,4 +1,3 @@
-## iGrafx Liveconnect:
 
 This module provides a Kafka infrastructure setup located in the `docker-compose/` subdirectory. It includes essential components for managing and interacting with Kafka and optional tools for extended functionality:
 
